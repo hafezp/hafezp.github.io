@@ -1,26 +1,22 @@
 ---
-# Front matter خالی الزامی است تا جکیل این فایل را کامپایل کند
+# Front matter 
 ---
 
-// ۱. تنظیم پالت رنگی اختصاصی دفاع سایبری (Cyber Dark Mode)
-$background-color: #0d1117;       // مشکی مایل به سرمه‌ای تیره (استاندارد گیت‌هاب دارک)
-$text-color: #c9d1d9;             // خاکستری روشن ملایم برای خوانایی متون طولانی
-$link-base-color: #58a6ff;        // آبی سایبری خوانا برای لینک‌ها
-$link-visited-color: #8b949e;     // خاکستری برای لینک‌های دیده‌شده
-$brand-color: #3fb950;            // سبز ترمینالی تمیز برای هایلایت‌ها و برندینگ
+$background-color: #0d1117;       
+$text-color: #c9d1d9;             
+$link-base-color: #58a6ff;        
+$link-visited-color: #8b949e;     
+$brand-color: #3fb950;            
 
 $grey-color: #8b949e;
-$grey-color-light: #161b22;       // پس‌زمینه هدر، فوتر، باکس کدها و جداول
+$grey-color-light: #161b22;       
 $grey-color-dark: #f0f6fc;
 
-// ۲. فونت‌های مدرن، فنی و سیستم‌محور
 $base-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 $code-font-family: "JetBrains Mono", "Fira Code", Menlo, Monaco, Consolas, monospace;
 
-// ۳. ایمپورت استایل‌های پایه قالب Minima
 @import "minima";
 
-// ۴. اصلاحات دقیق نوار بالا (Header) و پایین (Footer) برای محیط دارک
 .site-header {
   background-color: #161b22;
   border-bottom: 1px solid #30363d;
@@ -45,7 +41,6 @@ $code-font-family: "JetBrains Mono", "Fira Code", Menlo, Monaco, Consolas, monos
   color: #8b949e;
 }
 
-// ۵. زیبایی‌بخشی به بلوک‌های کد و نقل‌قول‌ها (Code Blocks & Blockquotes)
 pre, code {
   background-color: #161b22 !important;
   border: 1px solid #30363d;
@@ -57,17 +52,15 @@ blockquote {
   color: #8b949e;
 }
 
-/* ========================================
-   حذف خط بالای هدر و اتصال کامل به سقف مرورگر
-   ======================================== */
+/* ========================================*/
 html, body {
   margin: 0 !important;
   padding: 0 !important;
-  background-color: #0d1117 !important; // هماهنگ با پس‌زمینه دارک
+  background-color: #0d1117 !important; 
 }
 
 .site-header {
-  border-top: none !important;          // حذف خط پیش‌فرض بالای هدر
+  border-top: none !important;          
   border-bottom: 1px solid #30363d !important;
   background-color: #161b22 !important;
   margin-top: 0 !important;
