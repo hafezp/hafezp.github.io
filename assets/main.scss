@@ -1,1 +1,59 @@
+---
+# Front matter خالی الزامی است تا جکیل این فایل را کامپایل کند
+---
+
+// ۱. تنظیم پالت رنگی اختصاصی دفاع سایبری (Cyber Dark Mode)
+$background-color: #0d1117;       // مشکی مایل به سرمه‌ای تیره (استاندارد گیت‌هاب دارک)
+$text-color: #c9d1d9;             // خاکستری روشن ملایم برای خوانایی متون طولانی
+$link-base-color: #58a6ff;        // آبی سایبری خوانا برای لینک‌ها
+$link-visited-color: #8b949e;     // خاکستری برای لینک‌های دیده‌شده
+$brand-color: #3fb950;            // سبز ترمینالی تمیز برای هایلایت‌ها و برندینگ
+
+$grey-color: #8b949e;
+$grey-color-light: #161b22;       // پس‌زمینه هدر، فوتر، باکس کدها و جداول
+$grey-color-dark: #f0f6fc;
+
+// ۲. فونت‌های مدرن، فنی و سیستم‌محور
+$base-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+$code-font-family: "JetBrains Mono", "Fira Code", Menlo, Monaco, Consolas, monospace;
+
+// ۳. ایمپورت استایل‌های پایه قالب Minima
+@import "minima";
+
+// ۴. اصلاحات دقیق نوار بالا (Header) و پایین (Footer) برای محیط دارک
+.site-header {
+  background-color: #161b22;
+  border-bottom: 1px solid #30363d;
+}
+
+.site-title, .site-title:visited {
+  color: #f0f6fc !important;
+  font-weight: 600;
+}
+
+.site-nav .page-link {
+  color: #c9d1d9 !important;
+}
+
+.site-nav .page-link:hover {
+  color: #58a6ff !important;
+}
+
+.site-footer {
+  background-color: #161b22;
+  border-top: 1px solid #30363d;
+  color: #8b949e;
+}
+
+// ۵. زیبایی‌بخشی به بلوک‌های کد و نقل‌قول‌ها (Code Blocks & Blockquotes)
+pre, code {
+  background-color: #161b22 !important;
+  border: 1px solid #30363d;
+  color: #79c0ff;
+}
+
+blockquote {
+  border-left: 4px solid #3fb950;
+  color: #8b949e;
+}
 
