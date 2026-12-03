@@ -1,9 +1,7 @@
 ---
 layout: home
-title: "Cyber Defense Research & Reading Log"
+title: "Home"
 ---
-
-# My Reading Archive
 
 A curated record of books, research papers, and insights in cyber defense.
 
