@@ -11,4 +11,3 @@ In this space, I log and reflect on the books and articles I read.
 
 - [Books](books.md)
 - [Articles](articles.md)
-- [Reading Notes](notes.md)
