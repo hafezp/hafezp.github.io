@@ -1,11 +1,11 @@
 ---
 layout: home
-title: "Reading Log"
+title: "Cyber Defense Research & Reading Log"
 ---
 
 # My Reading Archive
 
-In this space, I log and reflect on the books and articles I read.
+A curated record of books, research papers, and insights in cyber defense.
 
 ## Categories
 
