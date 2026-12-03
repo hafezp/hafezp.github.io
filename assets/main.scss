@@ -57,3 +57,18 @@ blockquote {
   color: #8b949e;
 }
 
+/* ========================================
+   حذف خط بالای هدر و اتصال کامل به سقف مرورگر
+   ======================================== */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+  background-color: #0d1117 !important; // هماهنگ با پس‌زمینه دارک
+}
+
+.site-header {
+  border-top: none !important;          // حذف خط پیش‌فرض بالای هدر
+  border-bottom: 1px solid #30363d !important;
+  background-color: #161b22 !important;
+  margin-top: 0 !important;
+}
