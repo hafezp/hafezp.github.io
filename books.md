@@ -7,12 +7,10 @@ title: "Books"
 
 ## 1. Book Title
 
-- **Author:** Author Name
 - **Topic:** Book Topic
 - **Status:** Completed
 - **Reading Date:** 2026
-- **Language:** English / Persian
-- **Link:** [Book Link](https://example.com)
+
 
 ### Short Takeaway
 
