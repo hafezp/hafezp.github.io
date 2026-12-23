@@ -5,17 +5,17 @@ title: "Books"
 
 # Read Books
 
-## 1. Book Title
-
-- **Topic:** Book Topic
-- **Status:** Completed
-- **Reading Date:** 2026
-
+## 1. Windows Internals
+- **Status:** In Progress
 
 ---
 
-## 2. Second Book Title
 
-- **Topic:** Book Topic
+## 2. Evasive Malware
 - **Status:** Completed
-- **Reading Date:** 2026
+
+---
+
+
+## 2. Practical Malware Analysis
+- **Status:** Completed
